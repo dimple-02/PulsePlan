@@ -447,3 +447,12 @@ Please ensure that sensitive information, environment files, and credentials are
 - Refined action buttons for project and task management.
 - Made small adjustments to improve user interaction.
 - Improved consistency across dashboard components.
+
+
+## 🔍 Additional Functionalities
+
+- **Search Functionality:** Helps users quickly find relevant projects and tasks.
+- **Task Organization:** Allows tasks to be managed through different Kanban stages.
+- **Workspace Management:** Keeps projects and team activities organized within workspaces.
+- **Role-Based Access:** Provides different permissions based on user roles.
+- **User Authentication:** Supports secure login and email verification.
