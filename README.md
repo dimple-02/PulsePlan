@@ -456,3 +456,16 @@ Please ensure that sensitive information, environment files, and credentials are
 - **Workspace Management:** Keeps projects and team activities organized within workspaces.
 - **Role-Based Access:** Provides different permissions based on user roles.
 - **User Authentication:** Supports secure login and email verification.
+
+
+## 📋 Kanban Task Workflow
+
+PulsePlan organizes tasks using a Kanban board with five stages:
+
+- **Backlog:** Tasks planned for future work.
+- **To Do:** Tasks ready to be started.
+- **In Progress:** Tasks currently being worked on.
+- **Review:** Tasks waiting for review.
+- **Done:** Successfully completed tasks.
+
+This workflow helps teams track project progress and manage tasks efficiently.
