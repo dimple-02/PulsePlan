@@ -441,3 +441,9 @@ Contributions are welcome! If you would like to improve PulsePlan, follow these 
 
 Please ensure that sensitive information, environment files, and credentials are not included in commits.
 
+## 🖱️ UI Improvements
+
+- Improved button labels for better clarity and usability.
+- Refined action buttons for project and task management.
+- Made small adjustments to improve user interaction.
+- Improved consistency across dashboard components.
