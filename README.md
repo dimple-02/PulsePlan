@@ -426,3 +426,18 @@ PulsePlan uses a calm indigo/slate visual system, compact information cards, res
 ## 📄 License
 
 This repository does not currently declare a license. Add one before distributing PulsePlan outside the project team.
+
+
+## 🤝 Contributing
+
+Contributions are welcome! If you would like to improve PulsePlan, follow these steps:
+
+1. Review the existing project structure and functionality.
+2. Create a separate branch for your changes.
+3. Make your improvements while following the existing coding conventions.
+4. Test your changes to ensure that existing functionality works correctly.
+5. Commit your changes with a clear and descriptive commit message.
+6. Push your branch and open a pull request for review.
+
+Please ensure that sensitive information, environment files, and credentials are not included in commits.
+
