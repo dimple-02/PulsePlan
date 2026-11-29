@@ -469,3 +469,13 @@ PulsePlan organizes tasks using a Kanban board with five stages:
 - **Done:** Successfully completed tasks.
 
 This workflow helps teams track project progress and manage tasks efficiently.
+
+## 🔐 Security & Authentication
+
+PulsePlan includes security measures to protect user accounts and application data:
+
+- **JWT Authentication:** Uses secure authentication tokens stored in HTTP-only cookies.
+- **Email Verification:** Verifies users through OTP-based email verification.
+- **Role-Based Access Control:** Restricts access according to user roles and permissions.
+- **Rate Limiting:** Helps prevent excessive requests to the application.
+- **Input Validation:** Validates user input before processing requests.
