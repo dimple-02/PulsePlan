@@ -31,7 +31,7 @@ export default function Input({
           htmlFor={inputId}
           className="block text-xs font-semibold text-slate-700 dark:text-[#F8F6EF] uppercase tracking-wider mb-1.5"
         >
-          {label} {required && <span className="text-rose-500">*</span>}
+          {label} {required && <span aria-hidden="true" className="text-rose-500">*</span>}
         </label>
       )}
 
@@ -50,6 +50,10 @@ export default function Input({
           onChange={onChange}
           placeholder={placeholder}
           required={required}
+          aria-invalid={error ? 'true' : undefined}
+          aria-describedby={
+            error ? `${inputId}-error` : helperText ? `${inputId}-helper` : undefined
+          }
           className={`block w-full rounded-lg text-base sm:text-sm border transition-colors focus:outline-none focus:ring-2 focus:ring-offset-0 ${
             Icon ? 'pl-9' : 'pl-3.5'
           } pr-3.5 py-2.5 ${
@@ -62,9 +66,9 @@ export default function Input({
       </div>
 
       {error ? (
-        <p className="mt-1 text-xs text-rose-600 dark:text-rose-400 font-medium">{error}</p>
+        <p id={`${inputId}-error`} className="mt-1 text-xs text-rose-600 dark:text-rose-400 font-medium">{error}</p>
       ) : helperText ? (
-        <p className="mt-1 text-xs text-slate-500 dark:text-[#A6A1B5]">{helperText}</p>
+        <p id={`${inputId}-helper`} className="mt-1 text-xs text-slate-500 dark:text-[#A6A1B5]">{helperText}</p>
       ) : null}
     </div>
   );
