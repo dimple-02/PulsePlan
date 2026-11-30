@@ -25,7 +25,7 @@ export default function Select({
           htmlFor={selectId}
           className="block text-xs font-semibold text-slate-700 dark:text-[#F8F6EF] uppercase tracking-wider mb-1.5"
         >
-          {label} {required && <span className="text-rose-500">*</span>}
+          {label} {required && <span aria-hidden="true" className="text-rose-500">*</span>}
         </label>
       )}
 
@@ -35,6 +35,10 @@ export default function Select({
         value={value}
         onChange={onChange}
         required={required}
+        aria-invalid={error ? 'true' : undefined}
+        aria-describedby={
+          error ? `${selectId}-error` : helperText ? `${selectId}-helper` : undefined
+        }
         className={`block w-full rounded-lg text-base sm:text-sm border transition-colors px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-offset-0 bg-white dark:bg-[#100E17] ${
           error
             ? 'border-rose-300 dark:border-rose-500/50 text-rose-900 dark:text-rose-200 focus:border-rose-500 focus:ring-rose-200 dark:focus:ring-rose-900/40'
@@ -54,9 +58,9 @@ export default function Select({
       </select>
 
       {error ? (
-        <p className="mt-1 text-xs text-rose-600 dark:text-rose-400 font-medium">{error}</p>
+        <p id={`${selectId}-error`} className="mt-1 text-xs text-rose-600 dark:text-rose-400 font-medium">{error}</p>
       ) : helperText ? (
-        <p className="mt-1 text-xs text-slate-500 dark:text-[#A6A1B5]">{helperText}</p>
+        <p id={`${selectId}-helper`} className="mt-1 text-xs text-slate-500 dark:text-[#A6A1B5]">{helperText}</p>
       ) : null}
     </div>
   );
