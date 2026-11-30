@@ -441,3 +441,41 @@ Contributions are welcome! If you would like to improve PulsePlan, follow these 
 
 Please ensure that sensitive information, environment files, and credentials are not included in commits.
 
+## 🖱️ UI Improvements
+
+- Improved button labels for better clarity and usability.
+- Refined action buttons for project and task management.
+- Made small adjustments to improve user interaction.
+- Improved consistency across dashboard components.
+
+
+## 🔍 Additional Functionalities
+
+- **Search Functionality:** Helps users quickly find relevant projects and tasks.
+- **Task Organization:** Allows tasks to be managed through different Kanban stages.
+- **Workspace Management:** Keeps projects and team activities organized within workspaces.
+- **Role-Based Access:** Provides different permissions based on user roles.
+- **User Authentication:** Supports secure login and email verification.
+
+
+## 📋 Kanban Task Workflow
+
+PulsePlan organizes tasks using a Kanban board with five stages:
+
+- **Backlog:** Tasks planned for future work.
+- **To Do:** Tasks ready to be started.
+- **In Progress:** Tasks currently being worked on.
+- **Review:** Tasks waiting for review.
+- **Done:** Successfully completed tasks.
+
+This workflow helps teams track project progress and manage tasks efficiently.
+
+## 🔐 Security & Authentication
+
+PulsePlan includes security measures to protect user accounts and application data:
+
+- **JWT Authentication:** Uses secure authentication tokens stored in HTTP-only cookies.
+- **Email Verification:** Verifies users through OTP-based email verification.
+- **Role-Based Access Control:** Restricts access according to user roles and permissions.
+- **Rate Limiting:** Helps prevent excessive requests to the application.
+- **Input Validation:** Validates user input before processing requests.
