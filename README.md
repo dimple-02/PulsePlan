@@ -472,10 +472,21 @@ This workflow helps teams track project progress and manage tasks efficiently.
 
 ## 🔐 Security & Authentication
 
-PulsePlan includes security measures to protect user accounts and application data:
+PulsePlan includes security measures to protect user accounts and application data:s
 
 - **JWT Authentication:** Uses secure authentication tokens stored in HTTP-only cookies.
 - **Email Verification:** Verifies users through OTP-based email verification.
 - **Role-Based Access Control:** Restricts access according to user roles and permissions.
 - **Rate Limiting:** Helps prevent excessive requests to the application.
-- **Input Validation:** Validates user input before processing requests.
+- **Input Validation:** Validates user input before processing requests.4
+
+
+- ## 🎨 Reusable UI Components
+
+PulsePlan uses reusable UI components to maintain a consistent user experience.
+
+- **Buttons:** Consistent primary, secondary, and action buttons.
+- **Cards:** Reusable cards for displaying projects and dashboard statistics.
+- **Modals:** Dialogs for creating and editing projects and tasks.
+- **Badges:** Visual indicators for task priority and project status.
+- **Form Inputs:** Consistent input fields with validation.
